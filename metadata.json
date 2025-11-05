@@ -1,0 +1,7 @@
+{
+  "name": "TeacherBot Assistant App",
+  "description": "A virtual co-teacher mobile app providing pronunciation assistance, interactive quizzes, and AI voice feedback for teachers and students.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
